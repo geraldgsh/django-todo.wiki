@@ -37,3 +37,20 @@ DATABASES = {
     }
 }
 ```
+
+This is currently configured to use SQLite as a database. Change this so that our PostgreSQL database is used instead.
+
+Change the engine so that it uses the postgresql_psycopg2 backend instead of the sqlite3 backend.
+
+```python
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME': 'backend',
+        'USER': 'postgres',
+        'PASSWORD': 'postgres',
+        'HOST': 'localhost',
+        'PORT': '5432',
+    }
+}
+```
