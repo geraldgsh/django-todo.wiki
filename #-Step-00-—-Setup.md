@@ -54,3 +54,47 @@ DATABASES = {
     }
 }
 ```
+
+## (OPTION#1) DB setup with docker
+Open terminal and type the following command
+
+```
+docker run -d --name backend -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=postgres -d -p 5432:5432 postgres
+```
+
+### Additional useful docker commands
+#### List containers with commands below;
+```sh
+$ docker container ls -a
+
+# Start certain container
+$ docker start <container ID>
+
+# Stop specific container
+$ docker stop <container>
+
+# Remote inactive containers
+$ docker container prune -a
+
+# Remove containers
+$ docker rm <container ID>
+
+# Remove images
+$ docker rmi <image ID>
+
+# Delete volumes
+$ docker volume rm <volume ID>
+```
+
+## (OPTION#2) DB setup with Linux
+
+Open terminal and type the following command
+
+```
+sudo -u postgres createuser -s railsdevuser
+sudo -u postgres psql
+postgres=# \password railsdevuser
+Enter new password:
+Enter it again:
+\q
+```
