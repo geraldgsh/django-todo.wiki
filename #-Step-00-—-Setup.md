@@ -27,9 +27,17 @@ Before we install applications within the virtual environment, activate it by ty
 source backendenv/bin/activate
 ```
 
-Once virtual environment is active, install Django with <code>pip</code>. We will also install the psycopg2 package that will allow us to use the database we configured:
+Once virtual environment is active, install Django with <code><b>pip</b></code>. We will also install the <code><b>psycopg2</b><code> package that will allow us to use the database we configured:
 
+```
+pip install django psycopg2
+```
 
+Start a Django project within our backend directory. This will create a child directory of the same name to hold the code itself, and will create a management script within the current directory. Add the dot at the end of the command so that this is set up correctly:
+
+```
+django-admin.py startproject backend
+```
 
 ## Configure the Django Database Settings
 
