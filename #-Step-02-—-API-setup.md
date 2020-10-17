@@ -44,5 +44,32 @@ CORS_ORIGIN_WHITELIST = (
      'localhost:3000/'
  )
 ```
-
+<br>
 Django-cors-headers is a python library that will help in preventing the errors that we would normally get due to CORS. rules. In the <code><b>CORS_ORIGIN_WHITELIST</b></code> snippet, we whitelisted <code><b>localhost:3000</b></code> because we want the frontend (which will be served on that port) of the application to interact with the API.
+<br>
+<br>
+
+## Creating serializers for the Todo model
+
+Serializers converts model instances to JSON so that the frontend can work with the received data easily. We will create a <code><b>todo/serializers.py</b></code> file:
+
+```
+$ touch todo/serializers.py
+```
+
+Open the serializers.py file and update it with the following code:
+
+```python
+# todo/serializers.py
+
+from rest_framework import serializers
+from .models import Todo
+
+class TodoSerializer(serializers.ModelSerializer):
+  class Meta:
+    model = Todo
+    fields = ('id', 'title', 'description', 'completed')
+```
+
+In the code snippet above, we specified the model to work with and the fields we want to be converted to JSON.
+
