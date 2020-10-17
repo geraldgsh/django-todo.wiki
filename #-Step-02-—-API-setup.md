@@ -44,3 +44,5 @@ CORS_ORIGIN_WHITELIST = (
      'localhost:3000/'
  )
 ```
+
+Django-cors-headers is a python library that will help in preventing the errors that we would normally get due to CORS. rules. In the <code><b>CORS_ORIGIN_WHITELIST</b></code> snippet, we whitelisted <code><b>localhost:3000</b></code> because we want the frontend (which will be served on that port) of the application to interact with the API.
