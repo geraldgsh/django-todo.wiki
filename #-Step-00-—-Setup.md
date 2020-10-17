@@ -12,12 +12,24 @@ Navigate into the directory:
 $ cd django-react-todo
 ```
 
-Install Django using Pipenv then create a new project called backend:
+Install Django using Pipenv then create a virtual environment to store Django project’s Python requirements by typing:
 
 ```
 $ pipenv install django
-$ django-admin startproject backend
+$ virtualenv myprojectenv
 ```
+
+This will install a local copy of Python and pip into a directory called backendenv within project directory.
+
+Before we install applications within the virtual environment, activate it by typing:
+
+```
+source backendenv/bin/activate
+```
+
+Once virtual environment is active, install Django with <code>pip</code>. We will also install the psycopg2 package that will allow us to use the database we configured:
+
+
 
 ## Configure the Django Database Settings
 
