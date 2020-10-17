@@ -38,3 +38,11 @@ class Todo(models.Model):
   def _str_(self):
     return self.title
 ```
+The code snippet above describes three properties on the Todo model:
+
+* Title
+* Description
+* Completed
+
+The completed property is the status of a task; a task will either be completed or not completed at any time.
+
