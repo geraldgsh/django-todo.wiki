@@ -52,13 +52,13 @@ Enter it again:
 Create the project’s directory
 
 ```
-$ mkdir django-react-todo
+$ mkdir django-todo
 ``` 
 
 Navigate into the directory:
 
 ```
-$ cd django-react-todo
+$ cd django-todo
 ```
 
 Install Pipenv using pip and activate a new virtual environment:
