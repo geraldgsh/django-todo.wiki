@@ -122,3 +122,5 @@ Restart the server and visit this address — http://localhost:8000/api/todos:
 ```
 $ python manage.py runserver
 ```
+
+Users can also perform DELETE and UPDATE operations on specific Todo items using their id primary keys. To do this, users will visit an address with this structure <code><b>/api/todos/id</b></code>. Let’s try with this address — http://localhost:8000/api/todos/1:
