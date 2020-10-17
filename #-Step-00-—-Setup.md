@@ -126,3 +126,35 @@ Enter new password:
 Enter it again:
 \q
 ```
+<br>
+<br>
+
+## Migrate the Database and Test
+
+Set up the initial database structure:
+
+```
+cd ~/backend
+python manage.py makemigrations
+python manage.py migrate
+```
+
+After creating the database structure, create an administrative account by typing:
+
+```
+python manage.py createsuperuser
+```
+
+You will be asked to select a username, provide an email address, and choose and confirm a password for the account.
+
+Once an admin account is set up, test that the database by starting up the Django development server:
+
+```
+python manage.py runserver
+```
+
+On the web browser, visit your server’s domain name or IP address followed by :8000 to reach default Django root page:
+
+```
+http://server_domain_or_IP:8000
+```
