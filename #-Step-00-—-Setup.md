@@ -77,8 +77,11 @@ DATABASES = {
     }
 }
 ```
+<br>
+<br>
 
 ## (OPTION#1) DB setup with docker
+
 Open terminal and type the following command
 
 ```
@@ -108,6 +111,8 @@ $ docker rmi <image ID>
 # Delete volumes
 $ docker volume rm <volume ID>
 ```
+<br>
+<br>
 
 ## (OPTION#2) DB setup with Linux
 
