@@ -35,3 +35,12 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 ```
+
+Add this code snippet to the bottom of the <code><b>backend/settings.py</b></code> file:
+
+```python
+# we whitelist localhost:3000 because that's where frontend will be served
+CORS_ORIGIN_WHITELIST = (
+     'localhost:3000/'
+ )
+```
