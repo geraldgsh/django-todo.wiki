@@ -23,7 +23,7 @@ INSTALLED_APPS = [
 
 Create a model to define how the Todo items should be stored in the database, open the todo/models.py file and update it with this snippet:
 
-'''python
+```python
 # todo/models.py
 
 from django.db import models
