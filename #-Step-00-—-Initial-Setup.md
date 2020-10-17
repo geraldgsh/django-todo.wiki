@@ -12,19 +12,18 @@ Navigate into the directory:
 $ cd django-react-todo
 ```
 
-Install Django using Pipenv then create a virtual environment to store Django project’s Python requirements by typing:
+Install Pipenv using pip and activate a new virtual environment:
 
 ```
-$ pipenv install django
-$ virtualenv myprojectenv
+$ pip install pipenv
+$ pipenv shell
 ```
 
-This will install a local copy of Python and pip into a directory called backendenv within project directory.
-
-Before we install applications within the virtual environment, activate it by typing:
+Install Django using Pipenv then create a new project called backend:
 
 ```
-source backendenv/bin/activate
+$ pip install django psycopg2
+$ django-admin startproject backend
 ```
 
 Once virtual environment is active, install Django with <code><b>pip</b></code>. We will also install the <code><b>psycopg2</b></code> package that will allow us to use the database we configured:
@@ -33,13 +32,6 @@ Once virtual environment is active, install Django with <code><b>pip</b></code>.
 pip install django psycopg2
 ```
 
-Start a Django project within backend directory. This will create a child directory of the same name to hold the code itself, and will create a management script within the current directory. Add the dot at the end of the command so that this is set up correctly:
-
-```
-django-admin.py startproject backend
-```
-<br>
-<br>
 
 
 ## Configure the Django Database Settings
@@ -77,8 +69,21 @@ DATABASES = {
     }
 }
 ```
+
+Nvigate into the newly created backend folder and start a new application called todo:
+
+```
+$ cd backend
+$ python manage.py startapp todo
+$ python manage.py migrate
+$ python manage.py runserver
+```
+
+You should see an instance of a Django application running on this address — http://localhost:8000
+
 <br>
 <br>
+
 
 ## (OPTION#1) DB setup with docker
 
@@ -128,6 +133,7 @@ Enter it again:
 ```
 <br>
 <br>
+
 
 ## Migrate the Database and Test
 
