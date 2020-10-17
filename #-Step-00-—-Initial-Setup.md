@@ -16,6 +16,8 @@ To perform linting:
 
 * Linting runs automatically when you save a file.
 * Open the Command Palette (Ctrl+Shift+P), then enter and select Python: Run Linting.
+<br>
+<br>
 
 ## (OPTION#1) DB setup with docker
 
