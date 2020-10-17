@@ -51,7 +51,7 @@ Django-cors-headers is a python library that will help in preventing the errors 
 
 ## Creating serializers for the Todo model
 
-Serializers converts model instances to JSON so that the frontend can work with the received data easily. We will create a <code><b>todo/serializers.py</b></code> file:
+Serializers converts model instances to JSON so that the frontend can work with the received data easily. Create a <code><b>todo/serializers.py</b></code> file:
 
 ```
 $ touch todo/serializers.py
@@ -72,4 +72,53 @@ class TodoSerializer(serializers.ModelSerializer):
 ```
 
 In the code snippet above, we specified the model to work with and the fields we want to be converted to JSON.
+<br>
+<br>
 
+## Creating the View
+
+Create a <code><b>TodoView</b></code> class in the <code><b>todo/views.py</b></code> file, so update it with the following code:
+
+```python
+# todo/views.py
+
+from django.shortcuts import render
+from rest_framework import viewsets          # add this
+from .serializers import TodoSerializer      # add this
+from .models import Todo                     # add this
+
+class TodoView(viewsets.ModelViewSet):       # add this
+  serializer_class = TodoSerializer          # add this
+  queryset = Todo.objects.all()              # add this
+```
+
+The <code><b>viewsets</b></code> base class provides the implementation for CRUD operations by default, what we had to do was specify the serializer class and the query set.
+
+Navigate to <code><b>backend/urls.py</b></code> file and completely replace it with the code below. This code specifies the URL path for the API:
+
+```python
+# backend/urls.py
+
+from django.contrib import admin
+from django.urls import path, include                 # add this
+from rest_framework import routers                    # add this
+from todo import views                            # add this
+
+router = routers.DefaultRouter()                      # add this
+router.register(r'todos', views.TodoView, 'todo')     # add this
+
+urlpatterns = [
+    path('admin/', admin.site.urls),         path('api/', include(router.urls))                # add this
+]
+```
+
+This is the final step that completes the building of the API, CRUD operations can now perform  on the Todo model. The router class allows the following queries:
+
+* <code><b>/todos/</b></code> - This returns a list of all the Todo items (Create and Read operations can be done here).
+* <code><b>/todos/id</b></code> - this returns a single Todo item using the id primary key (Update and Delete operations can be done here).
+
+Restart the server and visit this address — http://localhost:8000/api/todos:
+
+```
+$ python manage.py runserver
+```
