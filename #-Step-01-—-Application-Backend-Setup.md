@@ -46,3 +46,38 @@ The code snippet above describes three properties on the Todo model:
 
 The completed property is the status of a task; a task will either be completed or not completed at any time.
 
+Create a migration file and apply the changes to the database:
+
+```
+$ python manage.py makemigrations todo
+$ python manage.py migrate todo
+```
+
+Open the todo/admin.py file and update:
+
+```python
+# todo/admin.py
+
+from django.contrib import admin
+from .models import Todo # add this
+
+class TodoAdmin(admin.ModelAdmin):  # add this
+  list_display = ('title', 'description', 'completed') # add this
+
+# Register your models here.
+admin.site.register(Todo, TodoAdmin) # add this
+```
+
+Create a superuser account to access the admin interface:
+
+```
+$ python manage.py createsuperuser
+```
+
+Start the server once more and log in on the address — http://localhost:8000/admin:
+
+```
+$ python manage.py runserver
+```
+
+We can create, edit and delete Todo items using this interface.
