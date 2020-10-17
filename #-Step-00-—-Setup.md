@@ -38,6 +38,9 @@ Start a Django project within backend directory. This will create a child direct
 ```
 django-admin.py startproject backend
 ```
+<br>
+<br>
+
 
 ## Configure the Django Database Settings
 
