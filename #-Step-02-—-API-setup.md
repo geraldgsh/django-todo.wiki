@@ -7,3 +7,31 @@ $ pipenv install djangorestframework django-cors-headers
 ```
 
 Add <code><b>rest_framework</b></code> and <code><b>corsheaders</b></code> to the list of installed applications, so open the <code><b>backend/settings.py</b></code> file and update the <code><b>INSTALLED_APPS</b></code> and <code><b>MIDDLEWARE</b></code> sections accordingly:
+
+```python
+# backend/settings.py
+
+# Application definition
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'corsheaders',            # add this
+    'rest_framework',         # add this
+    'todo',
+  ]
+
+MIDDLEWARE = [
+    'corsheaders.middleware.CorsMiddleware',    # add this
+    'django.middleware.security.SecurityMiddleware',
+    'django.contrib.sessions.middleware.SessionMiddleware',
+    'django.middleware.common.CommonMiddleware',
+    'django.middleware.csrf.CsrfViewMiddleware',
+    'django.contrib.auth.middleware.AuthenticationMiddleware',
+    'django.contrib.messages.middleware.MessageMiddleware',
+    'django.middleware.clickjacking.XFrameOptionsMiddleware',
+]
+```
