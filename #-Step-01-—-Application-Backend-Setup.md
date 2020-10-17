@@ -21,3 +21,20 @@ INSTALLED_APPS = [
 
 ## Defining the Todo model
 
+Create a model to define how the Todo items should be stored in the database, open the todo/models.py file and update it with this snippet:
+
+'''python
+# todo/models.py
+
+from django.db import models
+# Create your models here.
+
+# add this
+class Todo(models.Model):
+  title = models.CharField(max_length=120)
+  description = models.TextField()
+  completed = models.BooleanField(default=False)
+
+  def _str_(self):
+    return self.title
+```
