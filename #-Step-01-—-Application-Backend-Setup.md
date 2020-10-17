@@ -68,12 +68,6 @@ class TodoAdmin(admin.ModelAdmin):  # add this
 admin.site.register(Todo, TodoAdmin) # add this
 ```
 
-Create a superuser account to access the admin interface:
-
-```
-$ python manage.py createsuperuser
-```
-
 Start the server once more and log in on the address — http://localhost:8000/admin:
 
 ```
