@@ -78,7 +78,8 @@ $ django-admin startproject backend
 Once virtual environment is active, install Django with <code><b>pip</b></code>. We will also install the <code><b>psycopg2</b></code> package that will allow us to use the database we configured:
 
 ```
-pip install django psycopg2
+$ cd backend
+$ pip install django psycopg2
 ```
 <br>
 <br>
