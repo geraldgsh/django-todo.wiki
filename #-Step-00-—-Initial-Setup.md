@@ -138,20 +138,12 @@ You should see an instance of a Django application running on this address — h
 
 
 
-## Migrate the Database and Test
-
-Set up the initial database structure:
-
-```
-cd ~/backend
-python manage.py makemigrations
-python manage.py migrate
-```
+## Test Database
 
 After creating the database structure, create an administrative account by typing:
 
 ```
-python manage.py createsuperuser
+$ python manage.py createsuperuser
 ```
 
 You will be asked to select a username, provide an email address, and choose and confirm a password for the account.
@@ -159,7 +151,7 @@ You will be asked to select a username, provide an email address, and choose and
 Once an admin account is set up, test that the database by starting up the Django development server:
 
 ```
-python manage.py runserver
+$ python manage.py runserver
 ```
 
 On the web browser, visit your server’s domain name or IP address followed by :8000 to reach default Django root page:
