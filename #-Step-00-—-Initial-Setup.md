@@ -1,3 +1,22 @@
+## Linter Setup
+
+Install pylint:
+
+```
+$ sudo pip3 install pylint 
+$ pip install pylint
+```
+
+On Visual Studio Code, to enable linters other than the default PyLint, open the Command Palette (Ctrl+Shift+P) and select the Python: Select Linter command. This command adds "python.linting.<linter>Enabled": true to your settings, where <linter> is the name of the chosen linter. See Specific linters for details.
+
+Enabling a linter prompts you to install the required packages in your selected environment for the chosen linter.
+
+Run linting#
+To perform linting:
+
+* Linting runs automatically when you save a file.
+* Open the Command Palette (Ctrl+Shift+P), then enter and select Python: Run Linting.
+
 ## (OPTION#1) DB setup with docker
 
 Open terminal and type the following command
