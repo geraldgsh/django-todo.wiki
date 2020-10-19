@@ -4,7 +4,6 @@ Install pylint:
 
 ```
 $ sudo pip3 install pylint 
-$ pip install pylint
 ```
 
 On Visual Studio Code, to enable linters other than the default PyLint, open the Command Palette (Ctrl+Shift+P) and select the Python: Select Linter command. This command adds "python.linting.<linter>Enabled": true to your settings, where <linter> is the name of the chosen linter. See Specific linters for details.
@@ -85,14 +84,14 @@ $ cd django-todo
 Install Pipenv using pip and activate a new virtual environment:
 
 ```
-$ pip install pipenv
+$ pip3 install pipenv
 $ pipenv shell
 ```
 
 Install Django using Pipenv then create a new project called backend:
 
 ```
-$ pip install django psycopg2
+$ pip3 install django
 $ django-admin startproject backend
 ```
 
@@ -100,7 +99,7 @@ Once virtual environment is active, install Django with <code><b>pip</b></code>.
 
 ```
 $ cd backend
-$ pip install django psycopg2
+$ pip install psycopg2
 ```
 <br>
 <br>
