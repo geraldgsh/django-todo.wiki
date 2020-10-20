@@ -6,6 +6,16 @@ So let's look at how we can deploy a Django application to Heroku easily in no t
 
 ## Getting Started
 
+Heroku refer a <code>Pipfile</code> over <code>requirements.txt</code>, but thankfully you can easily generate one with <code>pipenv</code>.
+
+Try this:
+
+<code><b>$ pip3 install --user pipenv</b></code> to install pipenv
+
+<code><b>$ pipenv install gunicorn</b></code> to add gunicorn to the pipfile
+
+<code><b>$ pipenv shell</b></code> to activate
+
 The first thing you need to do is to create an account on heroku. You can create one from here. Once you have created an account you need to install the Heroku Command Line Interface (CLI) that will be used manage and scale your applications, view your application logs, and run your application locally. You also need to have git installed on your machine.
 
 After the Heroku CLI is installed, open your terminal and log in to your heroku account using the following command:
