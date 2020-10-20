@@ -5,3 +5,6 @@ Setup;<br>
 
 Linters:<br>
 [VS](https://code.visualstudio.com/docs/python/linting)
+
+Heroku deployment:<br>
+[dev](https://dev.to/biplov/how-to-deploy-a-django-application-to-heroku-27nd)
