@@ -91,7 +91,7 @@ $ pipenv shell
 Install Django using Pipenv then create a new project called backend:
 
 ```
-$ pip3 install django
+$ pip3 install dj-database-url gunicorn whitenoise django-heroku psycopg2 djangorestframework django-cors-headers
 $ django-admin startproject backend
 ```
 
