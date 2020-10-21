@@ -37,7 +37,7 @@ Or you can manually list all dependencies on the requirements.txt file.
 The next thing Heroku web applications require is a Procfile. Inside your project root folder, create a new file called Procfile and add the following content:
 
 ```
-web: gunicorn myproject.wsgi
+web: gunicorn backend.wsgi
 ```
 
 You need to change my-application with the name of your Django project.
