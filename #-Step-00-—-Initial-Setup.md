@@ -101,6 +101,7 @@ Once virtual environment is active, install Django with <code><b>pip</b></code>.
 $ cd backend
 $ pip install psycopg2
 ```
+
 <br>
 <br>
 
@@ -141,10 +142,39 @@ DATABASES = {
 }
 ```
 
+Move files to root as below;
+
+```
+/django-todo
+├── Pipfile
+├── Pipfile.lock
+├── Procfile
+├── backend
+│   ├── __init__.py
+│   ├── asgi.py
+│   ├── settings.py
+│   ├── urls.py
+│   └── wsgi.py
+├── manage.py
+├── requirements.txt
+├── runtime.txt
+└── todo
+    ├── __init__.py
+    ├── admin.py
+    ├── apps.py
+    ├── migrations
+    │   ├── 0001_initial.py
+    │   └── __init__.py
+    ├── models.py
+    ├── serializers.py
+    ├── tests.py
+    └── views.py
+```
+
+
 Nvigate into the newly created backend folder and start a new application called todo:
 
 ```
-$ cd backend
 $ python manage.py startapp todo
 $ python manage.py migrate
 $ python manage.py runserver
