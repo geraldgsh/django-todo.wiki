@@ -10,3 +10,4 @@ Heroku deployment:<br>
 [dev](https://dev.to/biplov/how-to-deploy-a-django-application-to-heroku-27nd)<br>
 [Real Python](https://realpython.com/get-started-with-django-1/)<br>
 [SO](https://stackoverflow.com/questions/33021874/heroku-gunicorn-not-working-bash-gunicorn-command-not-found)
+[ext](https://tutorial-extensions.djangogirls.org/en/heroku/)
