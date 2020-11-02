@@ -49,8 +49,8 @@ The completed property is the status of a task; a task will either be completed 
 Create a migration file and apply the changes to the database:
 
 ```
-$ python manage.py makemigrations todo
-$ python manage.py migrate todo
+$ python3 manage.py makemigrations todo
+$ python3 manage.py migrate todo
 ```
 
 Open the todo/admin.py file and update:
@@ -71,7 +71,7 @@ admin.site.register(Todo, TodoAdmin) # add this
 Start the server once more and log in on the address — http://localhost:8000/admin:
 
 ```
-$ python manage.py runserver
+$ python3 manage.py runserver
 ```
 
 We can create, edit and delete Todo items using this interface.
